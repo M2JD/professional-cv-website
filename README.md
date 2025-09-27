@@ -1,4 +1,4 @@
-# 🚀 موقع سيرة ذاتية تفاعلي ومتطور
+# 🚀 Modern Interactive CV Template
 
 <div align="center">
 
@@ -6,76 +6,76 @@
 ![Responsive](https://img.shields.io/badge/Responsive-100%25-green?style=for-the-badge&logo=css3)
 ![Modern](https://img.shields.io/badge/Modern-Design-purple?style=for-the-badge&logo=javascript)
 
-**موقع سيرة ذاتية احترافي ومتطور قابل للتخصيص والتعديل**
+**Professional and modern CV template with customizable design and interactive features**
 
-[🌐 عرض مباشر](https://majd-egbarieh.github.io/cv) • [🎨 التخصيص](CUSTOMIZATION.md) • [📖 المميزات المتقدمة](ADVANCED_FEATURES.md)
+[🌐 Live Demo](https://majd-egbarieh.github.io/cv) • [🎨 Customization Guide](CUSTOMIZATION.md) • [📖 Advanced Features](ADVANCED_FEATURES.md)
 
 </div>
 
 ---
 
-## 📋 نظرة عامة
+## 📋 Overview
 
-هذا مشروع موقع سيرة ذاتية تفاعلي ومتطور تم تصميمه وتطويره من قبل **مجد اغباريه (Majd Egbarieh)** بهدف التسلية والتعلم. الموقع مصمم بأحدث التقنيات والتأثيرات البصرية المتقدمة، ويتميز بتصميم متجاوب ومتطور مع صور وتأثيرات تفاعلية احترافية.
+This is a modern interactive CV template designed and developed by **Majd Egbarieh** for entertainment and learning purposes. The website is built with the latest technologies and advanced visual effects, featuring a responsive and modern design with professional interactive images and animations.
 
-### 🎯 الهدف من المشروع
-- **التسلية والتعلم**: مشروع شخصي للتطوير المستمر
-- **قابل للتعديل**: يمكن لأي شخص استخدامه وتخصيصه
-- **مفتوح المصدر**: متاح للجميع للاستفادة والتطوير
-- **عرض المهارات**: إظهار قدرات التطوير والتصميم
+### 🎯 Project Goals
+- **Entertainment & Learning**: Personal project for continuous development
+- **Customizable**: Anyone can use and customize it
+- **Open Source**: Available for everyone to benefit and develop
+- **Skills Showcase**: Demonstrating development and design capabilities
 
 ---
 
-## ⚡ البدء السريع
+## ⚡ Quick Start
 
-### 📥 التحميل والتشغيل
+### 📥 Download and Run
 ```bash
-# 1. تحميل المشروع
+# 1. Clone the project
 git clone https://github.com/majd-egbarieh/cv.git
 cd cv
 
-# 2. تشغيل مباشر (افتح index.html في المتصفح)
+# 2. Run directly (open index.html in browser)
 start index.html
 
-# أو باستخدام خادم محلي (مفضل)
+# Or using a local server (preferred)
 npx serve .
-# أو
+# or
 python -m http.server 8000
 ```
 
-### 🚀 التشغيل السريع
-1. **تحميل المشروع** من GitHub
-2. **فتح ملف `index.html`** في أي متصفح حديث
-3. **الاستمتاع بالموقع** - لا حاجة لتثبيت أي شيء!
+### 🚀 Quick Setup
+1. **Download the project** from GitHub
+2. **Open `index.html`** in any modern browser
+3. **Enjoy the website** - no installation required!
 
 ---
 
-## 🎨 التخصيص السريع
+## 🎨 Quick Customization
 
-### 📁 الملفات المهمة للتعديل
+### 📁 Important Files to Edit
 ```bash
-📝 config.json          # المعلومات الشخصية والمهارات
-🎨 theme-config.js       # الألوان والثيمات
-💄 styles.css           # التصميم والتأثيرات
-⚡ script.js            # الوظائف والتفاعل والأداء
-🖨️ print-styles.css     # تصميم الطباعة
+📝 config.json          # Personal information and skills
+🎨 theme-config.js       # Colors and themes
+💄 styles.css           # Design and effects
+⚡ script.js            # Functions, interactions, and performance
+🖨️ print-styles.css     # Print design
 ```
 
-### 📝 تغيير المعلومات الشخصية
-افتح ملف `config.json` وعدل:
+### 📝 Change Personal Information
+Open `config.json` and edit:
 
 ```json
 {
-  "name": "اسمك هنا",
-  "arabic_name": "اسمك بالعربية", 
-  "job_title": "المسمى الوظيفي",
+  "name": "Your Name Here",
+  "arabic_name": "Your Name in Arabic", 
+  "job_title": "Job Title",
   "experience_years": 5,
-  "summary": "نبذة مختصرة عنك...",
-  "profile_image": "رابط صورتك الشخصية"
+  "summary": "Brief summary about you...",
+  "profile_image": "Your profile image URL"
 }
 ```
 
-### 🛠️ إضافة مهارات جديدة
+### 🛠️ Add New Skills
 ```json
 {
   "skills": [
@@ -95,197 +95,197 @@ python -m http.server 8000
 }
 ```
 
-### 📞 تحديث معلومات التواصل
+### 📞 Update Contact Information
 ```json
 {
   "contact": {
-    "email": "بريدك@example.com",
-    "phone": "رقم هاتفك",
-    "github": "رابط GitHub",
-    "linkedin": "رابط LinkedIn",
-    "location": "موقعك"
+    "email": "your@example.com",
+    "phone": "Your phone number",
+    "github": "GitHub link",
+    "linkedin": "LinkedIn link",
+    "location": "Your location"
   }
 }
 ```
 
 ---
 
-## 🌈 الثيمات والألوان
+## 🌈 Themes and Colors
 
-### 🎨 الثيمات المتاحة
-المشروع يحتوي على عدة ثيمات ألوان جاهزة:
+### 🎨 Available Themes
+The project includes several ready-to-use color themes:
 
-| الثيم | الألوان الأساسية | الاستخدام |
-|-------|------------------|-----------|
-| **Blue** | أزرق ورمادي | احترافي وهادئ |
-| **Green** | أخضر ورمادي | طبيعي ومريح |
-| **Purple** | بنفسجي ووردي | إبداعي وجذاب |
-| **Orange** | برتقالي وأصفر | دافئ وحيوي |
-| **Red** | أحمر ووردي | قوي ومؤثر |
+| Theme | Primary Colors | Usage |
+|-------|----------------|-------|
+| **Blue** | Blue and Gray | Professional and calm |
+| **Green** | Green and Gray | Natural and comfortable |
+| **Purple** | Purple and Pink | Creative and attractive |
+| **Orange** | Orange and Yellow | Warm and vibrant |
+| **Red** | Red and Pink | Strong and impactful |
 
-### 🎯 تغيير الألوان
+### 🎯 Change Colors
 ```javascript
-// في ملف theme-config.js
+// In theme-config.js
 const themes = {
     blue: {
-        primary: '#3498db',      // اللون الأساسي
-        secondary: '#2c3e50',    // اللون الثانوي
-        accent: '#e74c3c',       // لون التمييز
-        background: '#ecf0f1',   // لون الخلفية
-        text: '#2c3e50'          // لون النص
+        primary: '#3498db',      // Primary color
+        secondary: '#2c3e50',    // Secondary color
+        accent: '#e74c3c',       // Accent color
+        background: '#ecf0f1',   // Background color
+        text: '#2c3e50'          // Text color
     },
-    // يمكنك إضافة ثيمات جديدة هنا
+    // You can add new themes here
     custom: {
         primary: '#your-color',
         secondary: '#your-color',
-        // ... المزيد من الألوان
+        // ... more colors
     }
 };
 ```
 
 ---
 
-## 📁 هيكل المشروع
+## 📁 Project Structure
 
 ```
 CVM2JD/
-├── 📄 index.html              # الملف الرئيسي - نقطة البداية
-├── 🎨 styles.css              # ملف التصميم الرئيسي - الألوان والتأثيرات
-├── ⚡ script.js               # ملف JavaScript الرئيسي - الوظائف والتفاعل والأداء
-├── 📝 config.json             # ملف البيانات - المعلومات الشخصية والمهارات
-├── 🌈 theme-config.js         # إعدادات الألوان - الثيمات والألوان المخصصة
-├── 🖨️ print-styles.css        # تصميم الطباعة - تحسين الطباعة والتصدير
-└── 📖 README.md               # دليل المشروع - هذا الملف
+├── 📄 index.html              # Main file - starting point
+├── 🎨 styles.css              # Main design file - colors and effects
+├── ⚡ script.js               # Main JavaScript file - functions, interactions, and performance
+├── 📝 config.json             # Data file - personal information and skills
+├── 🌈 theme-config.js         # Color settings - themes and custom colors
+├── 🖨️ print-styles.css        # Print design - optimized printing and export
+└── 📖 README.md               # Project guide - this file
 ```
 
-### 📋 شرح الملفات المهمة
+### 📋 Important Files Description
 
-| الملف | الوصف | متى تحتاج لتعديله |
-|-------|-------|------------------|
-| `index.html` | الهيكل الأساسي للصفحة | لإضافة أقسام جديدة أو تعديل المحتوى |
-| `config.json` | جميع البيانات الشخصية | لتغيير المعلومات، المهارات، الخبرات |
-| `styles.css` | التصميم والألوان | لتغيير المظهر العام والتأثيرات |
-| `theme-config.js` | إعدادات الألوان | لتغيير الألوان والثيمات |
-| `script.js` | الوظائف والتفاعل والأداء | لإضافة ميزات جديدة أو تعديل السلوك |
-| `print-styles.css` | تصميم الطباعة | لتخصيص شكل الطباعة والتصدير |
+| File | Description | When to Edit |
+|------|-------------|--------------|
+| `index.html` | Basic page structure | To add new sections or modify content |
+| `config.json` | All personal data | To change information, skills, experience |
+| `styles.css` | Design and colors | To change overall appearance and effects |
+| `theme-config.js` | Color settings | To change colors and themes |
+| `script.js` | Functions, interactions, and performance | To add new features or modify behavior |
+| `print-styles.css` | Print design | To customize print and export appearance |
 
-### 🎯 مميزات الهيكل المنظم
-- **ملفات أقل**: تم دمج الوظائف المتشابهة في ملفات واحدة
-- **أداء أفضل**: تم دمج تحسينات الأداء في script.js الرئيسي
-- **سهولة الصيانة**: هيكل بسيط وواضح
-- **لا تبعيات**: لا حاجة لـ package.json أو node_modules
-
----
-
-## 🎯 الأقسام الرئيسية
-
-### 🏠 القسم الرئيسي (Hero Section)
-- **صورة شخصية احترافية** مع تأثيرات متقدمة
-- **معلومات أساسية** مع رسوم متحركة
-- **أزرار تفاعلية** للتحميل والتواصل
-- **خلفية ديناميكية** مع تأثير Parallax
-
-### 👤 قسم "عني" (About)
-- **إحصائيات تفاعلية** مع أرقام متحركة
-- **وصف شخصي** مع تصميم أنيق
-- **اهتمامات مهنية** مع علامات ملونة
-- **صورة خلفية** مع تأثيرات بصرية
-
-### 💻 المهارات التقنية
-- **بطاقات مهارات متطورة** مع أيقونات ملونة
-- **أشرطة تقدم تفاعلية** مع رسوم متحركة
-- **ألوان مخصصة** لكل تقنية
-- **تأثيرات Hover** متقدمة
-
-### 🌐 اللغات
-- **أعلام الدول** لكل لغة
-- **مستويات الطلاقة** مع تصميم أنيق
-- **بطاقات تفاعلية** مع تأثيرات
-
-### 💼 الخبرات العملية
-- **Timeline متطور** مع تصميم زمني
-- **شعارات الشركات** مع صور
-- **إنجازات مفصلة** لكل وظيفة
-- **تأثيرات متقدمة** للعناصر
-
-### 🎓 التعليم
-- **بطاقات تعليمية** مع صور المؤسسات
-- **معلومات مفصلة** عن الشهادات
-- **تصميم أنيق** مع تأثيرات
-
-### 🚀 المشاريع
-- **صور المشاريع** مع تأثيرات Zoom
-- **تقنيات مستخدمة** مع علامات ملونة
-- **روابط GitHub والعرض المباشر**
-- **تصميم بطاقات** متطور
-
-### 🏆 الشهادات والدورات
-- **صور الشهادات** مع روابط التحقق
-- **معلومات مفصلة** عن كل شهادة
-- **تصميم بطاقات** أنيق
-
-### 🏅 الإنجازات والجوائز
-- **أيقونات تفاعلية** لكل إنجاز
-- **تفاصيل الإنجازات** مع السنوات
-- **تصميم بطاقات** احتفالي
-
-### 📞 التواصل
-- **معلومات التواصل** مع أيقونات
-- **نموذج تواصل متقدم** مع التحقق
-- **روابط التواصل الاجتماعي** مع ألوان مخصصة
+### 🎯 Organized Structure Benefits
+- **Fewer Files**: Similar functions merged into single files
+- **Better Performance**: Performance optimizations integrated into main script.js
+- **Easy Maintenance**: Simple and clear structure
+- **No Dependencies**: No need for package.json or node_modules
 
 ---
 
-## 🛠️ التقنيات المستخدمة
+## 🎯 Main Sections
+
+### 🏠 Hero Section
+- **Professional profile image** with advanced effects
+- **Basic information** with animations
+- **Interactive buttons** for download and contact
+- **Dynamic background** with Parallax effect
+
+### 👤 About Section
+- **Interactive statistics** with animated numbers
+- **Personal description** with elegant design
+- **Professional interests** with colored tags
+- **Background image** with visual effects
+
+### 💻 Technical Skills
+- **Advanced skill cards** with colored icons
+- **Interactive progress bars** with animations
+- **Custom colors** for each technology
+- **Advanced hover effects**
+
+### 🌐 Languages
+- **Country flags** for each language
+- **Fluency levels** with elegant design
+- **Interactive cards** with effects
+
+### 💼 Work Experience
+- **Advanced timeline** with chronological design
+- **Company logos** with images
+- **Detailed achievements** for each job
+- **Advanced effects** for elements
+
+### 🎓 Education
+- **Education cards** with institution images
+- **Detailed information** about certificates
+- **Elegant design** with effects
+
+### 🚀 Projects
+- **Project images** with Zoom effects
+- **Technologies used** with colored tags
+- **GitHub and live demo links**
+- **Advanced card design**
+
+### 🏆 Certificates and Courses
+- **Certificate images** with verification links
+- **Detailed information** about each certificate
+- **Elegant card design**
+
+### 🏅 Achievements and Awards
+- **Interactive icons** for each achievement
+- **Achievement details** with years
+- **Celebratory card design**
+
+### 📞 Contact
+- **Contact information** with icons
+- **Advanced contact form** with validation
+- **Social media links** with custom colors
+
+---
+
+## 🛠️ Technologies Used
 
 ### Frontend
-- **HTML5** - هيكل الصفحة
-- **CSS3** - التصميم والتأثيرات
-- **JavaScript (ES6+)** - التفاعل والوظائف
-- **GSAP** - الرسوم المتحركة المتقدمة
-- **AOS** - تأثيرات التمرير
-- **Font Awesome** - الأيقونات
+- **HTML5** - Page structure
+- **CSS3** - Design and effects
+- **JavaScript (ES6+)** - Interaction and functions
+- **GSAP** - Advanced animations
+- **AOS** - Scroll effects
+- **Font Awesome** - Icons
 
-### الأداء والتحسين (مدمجة في script.js)
-- **Lazy Loading** - تحميل كسول للصور
-- **Debouncing** - تحسين الأحداث
-- **Intersection Observer** - مراقبة العناصر
-- **CSS Variables** - إدارة الألوان
-- **Optimized Animations** - رسوم متحركة محسنة
-- **DOM Caching** - تخزين مؤقت للعناصر
-- **Performance Monitoring** - مراقبة الأداء
+### Performance and Optimization (Integrated in script.js)
+- **Lazy Loading** - Lazy image loading
+- **Debouncing** - Event optimization
+- **Intersection Observer** - Element monitoring
+- **CSS Variables** - Color management
+- **Optimized Animations** - Optimized animations
+- **DOM Caching** - Element caching
+- **Performance Monitoring** - Performance monitoring
 
-### التجاوب
-- **CSS Grid & Flexbox** - تخطيط متقدم
-- **Media Queries** - استعلامات الشاشة
-- **Mobile-First Design** - تصميم للجوال أولاً
-- **Touch-Friendly** - واجهة صديقة للمس
+### Responsiveness
+- **CSS Grid & Flexbox** - Advanced layout
+- **Media Queries** - Screen queries
+- **Mobile-First Design** - Mobile-first design
+- **Touch-Friendly** - Touch-friendly interface
 
 ---
 
-## 📱 التجاوب
+## 📱 Responsiveness
 
-### أحجام الشاشات المدعومة
+### Supported Screen Sizes
 - **Desktop**: 1200px+
 - **Tablet**: 768px - 1199px
 - **Mobile**: 320px - 767px
 
-### المميزات المتجاوبة
-- **قائمة طعام للجوال** مع رسوم متحركة
-- **تخطيط مرن** يتكيف مع جميع الأحجام
-- **صور محسنة** للشاشات المختلفة
-- **أزرار سهلة الاستخدام** على اللمس
+### Responsive Features
+- **Mobile hamburger menu** with animations
+- **Flexible layout** that adapts to all sizes
+- **Optimized images** for different screens
+- **Touch-friendly buttons** for touch
 
 ---
 
-## 🖨️ الطباعة والتصدير
+## 🖨️ Printing and Export
 
-### طباعة PDF
-1. اضغط `Ctrl+P` أو زر الطباعة
-2. اختر "حفظ كـ PDF"
-3. اضبط الإعدادات حسب الحاجة
+### PDF Printing
+1. Press `Ctrl+P` or print button
+2. Choose "Save as PDF"
+3. Adjust settings as needed
 
-### تحسين الطباعة
+### Print Optimization
 ```css
 @media print {
     .no-print {
@@ -299,199 +299,199 @@ CVM2JD/
 }
 ```
 
-### اختصارات لوحة المفاتيح
-- **Ctrl/Cmd + P**: طباعة
-- **Ctrl/Cmd + D**: تحميل PDF
-- **Esc**: إغلاق القوائم
+### Keyboard Shortcuts
+- **Ctrl/Cmd + P**: Print
+- **Ctrl/Cmd + D**: Download PDF
+- **Esc**: Close menus
 
 ---
 
-## ⚡ تحسينات الأداء (مدمجة في script.js)
+## ⚡ Performance Optimizations (Integrated in script.js)
 
-### تحسين التحميل
-- **Lazy Loading** للصور - تحميل الصور عند الحاجة فقط
-- **DOM Caching** - تخزين مؤقت للعناصر لتجنب البحث المتكرر
-- **Performance Monitoring** - مراقبة وقت التحميل والأداء
+### Loading Optimization
+- **Lazy Loading** for images - Load images only when needed
+- **DOM Caching** - Cache elements to avoid repeated searches
+- **Performance Monitoring** - Monitor loading time and performance
 
-### تحسين الرسوم المتحركة
-- **Debouncing** لأحداث التمرير - تحسين أداء التمرير
-- **Intersection Observer** لمراقبة العناصر - تحسين الرسوم المتحركة
-- **Passive Event Listeners** - تحسين استجابة الأحداث
+### Animation Optimization
+- **Debouncing** for scroll events - Optimize scroll performance
+- **Intersection Observer** for element monitoring - Optimize animations
+- **Passive Event Listeners** - Optimize event response
 
-### تحسين الذاكرة
-- **Event Delegation** لإدارة الأحداث
-- **Memory Leaks Prevention** منع تسريب الذاكرة
-- **Optimized Scroll Events** - تحسين أحداث التمرير
+### Memory Optimization
+- **Event Delegation** for event management
+- **Memory Leaks Prevention** - Prevent memory leaks
+- **Optimized Scroll Events** - Optimize scroll events
 
 ---
 
-## 🔧 استكشاف الأخطاء
+## 🔧 Troubleshooting
 
-### المشاكل الشائعة
+### Common Issues
 
-#### 1. الصور لا تظهر
+#### 1. Images Not Showing
 ```javascript
-// تأكد من صحة الروابط
+// Check link validity
 console.log('Image URL:', imageUrl);
 ```
 
-#### 2. التأثيرات لا تعمل
+#### 2. Effects Not Working
 ```javascript
-// تأكد من تحميل المكتبات
+// Check library loading
 if (typeof gsap !== 'undefined') {
     console.log('GSAP loaded');
 }
 ```
 
-#### 3. التجاوب لا يعمل
+#### 3. Responsiveness Not Working
 ```css
-/* تأكد من وجود Media Queries */
+/* Check for Media Queries */
 @media (max-width: 768px) {
-    /* التخصيصات */
+    /* Customizations */
 }
 ```
 
 ---
 
-## 🚀 النشر
+## 🚀 Deployment
 
-### النشر على GitHub Pages
-1. ارفع الملفات إلى repository
-2. اذهب إلى Settings > Pages
-3. اختر Source: Deploy from a branch
-4. اختر Branch: main
+### Deploy on GitHub Pages
+1. Upload files to repository
+2. Go to Settings > Pages
+3. Choose Source: Deploy from a branch
+4. Choose Branch: main
 
-### النشر على Netlify
-1. اربط repository بـ Netlify
-2. اضبط Build settings
-3. انشر تلقائياً
+### Deploy on Netlify
+1. Connect repository to Netlify
+2. Configure Build settings
+3. Deploy automatically
 
-### النشر على Vercel
-1. اربط repository بـ Vercel
-2. اضبط Framework Preset: Other
-3. انشر تلقائياً
+### Deploy on Vercel
+1. Connect repository to Vercel
+2. Set Framework Preset: Other
+3. Deploy automatically
 
 ---
 
-## 🔧 المتطلبات
+## 🔧 Requirements
 
-### المتصفحات المدعومة
+### Supported Browsers
 - **Chrome**: 80+
 - **Firefox**: 75+
 - **Safari**: 13+
 - **Edge**: 80+
 
-### المتطلبات التقنية
-- **JavaScript**: مفعل
-- **CSS Grid**: مدعوم
-- **Fetch API**: مدعوم
-- **Intersection Observer**: مدعوم
+### Technical Requirements
+- **JavaScript**: Enabled
+- **CSS Grid**: Supported
+- **Fetch API**: Supported
+- **Intersection Observer**: Supported
 
 ---
 
-## 📊 الإحصائيات
+## 📊 Statistics
 
-### الأداء
-- **سرعة التحميل**: < 2 ثانية
-- **Core Web Vitals**: ممتاز
+### Performance
+- **Loading Speed**: < 2 seconds
+- **Core Web Vitals**: Excellent
 - **Lighthouse Score**: 95+
 - **Accessibility**: 100%
 
-### التوافق
-- **الأجهزة المحمولة**: 100%
-- **الأجهزة اللوحية**: 100%
-- **أجهزة الكمبيوتر**: 100%
+### Compatibility
+- **Mobile Devices**: 100%
+- **Tablets**: 100%
+- **Desktop**: 100%
 
 ---
 
-## 👨‍💻 معلومات المطور
+## 👨‍💻 Developer Information
 
-### 🎯 عن مجد اغباريه (Majd Egbarieh)
-هذا المشروع تم تطويره من قبل **مجد اغباريه** كمشروع شخصي للتسلية والتعلم. الهدف هو إنشاء موقع سيرة ذاتية تفاعلي ومتطور يمكن لأي شخص استخدامه وتخصيصه.
+### 🎯 About Majd Egbarieh
+This project was developed by **Majd Egbarieh** as a personal project for entertainment and learning. The goal is to create an interactive and modern CV website that anyone can use and customize.
 
-### 🚀 الهدف من المشروع
-- **التسلية والتعلم**: مشروع شخصي للتطوير المستمر
-- **مشاركة المعرفة**: جعل الكود متاحاً للجميع
-- **عرض المهارات**: إظهار قدرات التطوير والتصميم
-- **مساعدة الآخرين**: توفير قالب جاهز للاستخدام
+### 🚀 Project Goals
+- **Entertainment & Learning**: Personal project for continuous development
+- **Knowledge Sharing**: Making code available to everyone
+- **Skills Showcase**: Demonstrating development and design capabilities
+- **Helping Others**: Providing a ready-to-use template
 
-### 📞 التواصل مع المطور
-- **الاسم**: مجد اغباريه (Majd Egbarieh)
-- **البريد الإلكتروني**: majd@example.com
+### 📞 Contact the Developer
+- **Name**: Majd Egbarieh
+- **Email**: majd@example.com
 - **GitHub**: [majd-egbarieh](https://github.com/majd-egbarieh)
 - **LinkedIn**: [majd-egbarieh](https://linkedin.com/in/majd-egbarieh)
 
 ---
 
-## 🤝 المساهمة
+## 🤝 Contributing
 
-### كيفية المساهمة
-1. **Fork** المشروع
-2. **إنشاء branch** جديد للميزة
-3. **Commit** التغييرات
-4. **Push** إلى Branch
-5. **إنشاء Pull Request**
+### How to Contribute
+1. **Fork** the project
+2. **Create** a new branch for the feature
+3. **Commit** changes
+4. **Push** to Branch
+5. **Create** Pull Request
 
-### معايير الكود
-- **ESLint** للتحقق من جودة JavaScript
-- **Prettier** لتنسيق الكود
-- **Semantic HTML** للوصول
-- **BEM CSS** لتنظيم الأنماط
-
----
-
-## 📄 الترخيص
-
-هذا المشروع مرخص تحت رخصة **MIT**. يمكنك استخدامه وتعديله بحرية.
+### Code Standards
+- **ESLint** for JavaScript quality check
+- **Prettier** for code formatting
+- **Semantic HTML** for accessibility
+- **BEM CSS** for style organization
 
 ---
 
-## 🎉 الشكر والتقدير
+## 📄 License
 
-- **Unsplash** للصور الاحترافية
-- **Font Awesome** للأيقونات
-- **Google Fonts** للخطوط العربية
-- **GSAP** للرسوم المتحركة المتقدمة
-- **AOS** لتأثيرات التمرير
+This project is licensed under the **MIT License**. You can use and modify it freely.
 
 ---
 
-## 🎯 نصائح سريعة
+## 🎉 Acknowledgments
 
-### 1. التخصيص السريع
-- **ابدأ بـ config.json**: غير المعلومات الشخصية أولاً
-- **جرب الثيمات المختلفة**: اختر الألوان المناسبة لك من theme-config.js
-- **أضف صورك الخاصة**: استبدل الصور الافتراضية
-- **استخدم script.js**: لإضافة وظائف جديدة أو تعديل السلوك
+- **Unsplash** for professional images
+- **Font Awesome** for icons
+- **Google Fonts** for Arabic fonts
+- **GSAP** for advanced animations
+- **AOS** for scroll effects
 
-### 2. تحسين الأداء
-- استخدم صور WebP
-- اضغط الصور
-- استخدم CDN للمكتبات
-- **تحسينات الأداء مدمجة في script.js**
+---
 
-### 3. تحسين SEO
-- أضف meta tags
-- استخدم semantic HTML
-- أضف structured data
+## 🎯 Quick Tips
 
-### 4. تحسين إمكانية الوصول
-- استخدم alt text للصور
-- تأكد من contrast الألوان
-- أضف keyboard navigation
+### 1. Quick Customization
+- **Start with config.json**: Change personal information first
+- **Try different themes**: Choose colors that suit you from theme-config.js
+- **Add your own images**: Replace default images
+- **Use script.js**: To add new features or modify behavior
 
-### 5. الأمان
-- استخدم HTTPS
-- تحقق من المدخلات
-- احم من XSS
+### 2. Performance Optimization
+- Use WebP images
+- Compress images
+- Use CDN for libraries
+- **Performance optimizations integrated in script.js**
+
+### 3. SEO Optimization
+- Add meta tags
+- Use semantic HTML
+- Add structured data
+
+### 4. Accessibility Improvement
+- Use alt text for images
+- Ensure color contrast
+- Add keyboard navigation
+
+### 5. Security
+- Use HTTPS
+- Validate inputs
+- Protect against XSS
 
 ---
 
 <div align="center">
 
-**⭐ إذا أعجبك المشروع، لا تنس إعطاءه نجمة على GitHub!**
+**⭐ If you like the project, don't forget to give it a star on GitHub!**
 
-**🔄 آخر تحديث**: ديسمبر 2024  
-**📦 الإصدار**: 2.0.0
+**🔄 Last Updated**: December 2024  
+**📦 Version**: 2.0.0
 
 </div>
