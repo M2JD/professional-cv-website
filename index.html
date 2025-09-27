@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مجد اغباريه - Full Stack Developer | مطور ويب متكامل</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="مطور ويب متكامل متخصص في تطوير تطبيقات الويب الحديثة والمتطورة. خبرة 3 سنوات في React, Node.js, و التقنيات المتقدمة">
+    <meta name="keywords" content="مطور ويب, Full Stack Developer, React, Node.js, JavaScript, تطوير تطبيقات">
+    <meta name="author" content="Majd Egbarieh">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="print-styles.css" media="print">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+    
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#3498db">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <div class="logo-animation">
+                    <span>م</span>
+                    <span>ج</span>
+                    <span>د</span>
+                </div>
+            </div>
+            <div class="loading-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="loading-text">جاري تحميل المحتوى...</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-text">
+                    <span class="logo-char">م</span>
+                    <span class="logo-char">ج</span>
+                    <span class="logo-char">د</span>
+                </div>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link" data-section="home">
+                    <span class="nav-icon">🏠</span>
+                    <span class="nav-text">الرئيسية</span>
+                </a>
+                <a href="#about" class="nav-link" data-section="about">
+                    <span class="nav-icon">👤</span>
+                    <span class="nav-text">عني</span>
+                </a>
+                <a href="#skills" class="nav-link" data-section="skills">
+                    <span class="nav-icon">💻</span>
+                    <span class="nav-text">المهارات</span>
+                </a>
+                <a href="#experience" class="nav-link" data-section="experience">
+                    <span class="nav-icon">💼</span>
+                    <span class="nav-text">الخبرات</span>
+                </a>
+                <a href="#projects" class="nav-link" data-section="projects">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-text">المشاريع</span>
+                </a>
+                <a href="#contact" class="nav-link" data-section="contact">
+                    <span class="nav-icon">📞</span>
+                    <span class="nav-text">التواصل</span>
+                </a>
+            </div>
+            <div class="nav-actions">
+                <button class="nav-toggle" id="nav-toggle">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="badge-icon">🚀</span>
+                    <span class="badge-text">مطور ويب متكامل</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    <span class="title-line">مرحباً، أنا</span>
+                    <span class="title-name" id="hero-name">مجد اغباريه</span>
+                    <span class="title-job" id="hero-job-title">Full Stack Developer</span>
+                </h1>
+                
+                <p class="hero-description" id="hero-summary">
+                    مطور ويب متكامل متخصص في تطوير تطبيقات الويب الحديثة والمتطورة. 
+                    أُتقن أحدث التقنيات وأسعى دائماً لتقديم حلول رقمية مبتكرة ومتميزة.
+                </p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" id="experience-years">3</div>
+                        <div class="stat-label">سنوات خبرة</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" id="projects-count">15</div>
+                        <div class="stat-label">مشروع مكتمل</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" id="clients-count">8</div>
+                        <div class="stat-label">عميل سعيد</div>
+                    </div>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="#contact" class="hero-btn btn-primary" id="contact-btn">
+                        <span class="btn-icon">📞</span>
+                        <span class="btn-text">تواصل معي</span>
+                    </a>
+                    <a href="#projects" class="hero-btn btn-secondary" id="download-btn">
+                        <span class="btn-icon">📁</span>
+                        <span class="btn-text">عرض أعمالي</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="profile-image-container">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face" alt="مجد اغباريه" class="profile-image" id="profile-image">
+                    <div class="profile-image-overlay">
+                        <div class="profile-status">
+                            <div class="status-dot"></div>
+                            <span>متاح للعمل</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-user"></i>
+                        عني
+                    </h2>
+                    <p class="section-subtitle">تعرف على خبراتي ومهاراتي في مجال تطوير الويب</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <div class="stat-number" id="experience-years-2">3</div>
+                                <div class="stat-label">سنوات خبرة</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" id="projects-count-2">15</div>
+                                <div class="stat-label">مشروع مكتمل</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" id="clients-count-2">8</div>
+                                <div class="stat-label">عميل سعيد</div>
+                            </div>
+                        </div>
+                        
+                        <div class="about-description">
+                            <p id="about-description">
+                                مطور ويب متكامل متخصص في تطوير تطبيقات الويب الحديثة والمتطورة. 
+                                أُتقن أحدث التقنيات وأسعى دائماً لتقديم حلول رقمية مبتكرة ومتميزة.
+                            </p>
+                        </div>
+                        
+                        <div class="about-interests">
+                            <h4>مجالات اهتمامي</h4>
+                            <div class="interests-list" id="interests-list">
+                                <span class="interest-tag">التطوير الحديث</span>
+                                <span class="interest-tag">التصميم الرقمي</span>
+                                <span class="interest-tag">الذكاء الاصطناعي</span>
+                                <span class="interest-tag">التقنيات الناشئة</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=600&h=400&fit=crop" alt="خلفية عني" class="about-bg-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-code"></i>
+                        المهارات التقنية
+                    </h2>
+                    <p class="section-subtitle">مهاراتي في لغات البرمجة وأطر العمل المختلفة</p>
+                </div>
+                
+                <div class="skills-grid" id="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-icon" style="background: #e34f26">
+                                <i class="fab fa-html5"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h3>HTML</h3>
+                                <div class="skill-level">90%</div>
+                            </div>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-bar" data-level="90" style="width: 0%; background: #e34f26"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-icon" style="background: #1572b6">
+                                <i class="fab fa-css3-alt"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h3>CSS</h3>
+                                <div class="skill-level">85%</div>
+                            </div>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-bar" data-level="85" style="width: 0%; background: #1572b6"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-icon" style="background: #f7df1e">
+                                <i class="fab fa-js-square"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h3>JavaScript</h3>
+                                <div class="skill-level">80%</div>
+                            </div>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-bar" data-level="80" style="width: 0%; background: #f7df1e"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-icon" style="background: #61dafb">
+                                <i class="fab fa-react"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h3>React</h3>
+                                <div class="skill-level">75%</div>
+                            </div>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-bar" data-level="75" style="width: 0%; background: #61dafb"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-icon" style="background: #339933">
+                                <i class="fab fa-node-js"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h3>Node.js</h3>
+                                <div class="skill-level">70%</div>
+                            </div>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-bar" data-level="70" style="width: 0%; background: #339933"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-icon" style="background: #3776ab">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <div class="skill-info">
+                                <h3>Python</h3>
+                                <div class="skill-level">65%</div>
+                            </div>
+                        </div>
+                        <div class="skill-progress">
+                            <div class="skill-bar" data-level="65" style="width: 0%; background: #3776ab"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Languages Section -->
+        <section id="languages" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-language"></i>
+                        اللغات
+                    </h2>
+                    <p class="section-subtitle">اللغات التي أتقنها</p>
+                </div>
+                
+                <div class="languages-grid" id="languages-grid">
+                    <div class="language-card">
+                        <div class="language-flag">🇵🇸</div>
+                        <div class="language-name">العربية</div>
+                        <div class="language-level">لغة أم</div>
+                    </div>
+                    
+                    <div class="language-card">
+                        <div class="language-flag">🇺🇸</div>
+                        <div class="language-name">الإنجليزية</div>
+                        <div class="language-level">جيد جداً</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-briefcase"></i>
+                        الخبرات العملية
+                    </h2>
+                    <p class="section-subtitle">رحلة عملي في مجال تطوير الويب</p>
+                </div>
+                
+                <div class="timeline" id="experience-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div class="timeline-info">
+                                    <h3>Full Stack Developer</h3>
+                                    <div class="timeline-company">شركة التقنية المتقدمة</div>
+                                    <div class="timeline-period">2022 - الحالي</div>
+                                </div>
+                            </div>
+                            <div class="timeline-description">تطوير تطبيقات ويب متكاملة باستخدام React و Node.js</div>
+                            <ul class="timeline-achievements">
+                                <li>تطوير 5 تطبيقات ويب ناجحة</li>
+                                <li>تحسين أداء التطبيقات بنسبة 40%</li>
+                                <li>تدريب فريق من 3 مطورين جدد</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div class="timeline-info">
+                                    <h3>Frontend Developer</h3>
+                                    <div class="timeline-company">استوديو التصميم الرقمي</div>
+                                    <div class="timeline-period">2021 - 2022</div>
+                                </div>
+                            </div>
+                            <div class="timeline-description">تصميم وتطوير واجهات المستخدم الحديثة</div>
+                            <ul class="timeline-achievements">
+                                <li>تصميم 10 مواقع إلكترونية</li>
+                                <li>تحسين تجربة المستخدم</li>
+                                <li>العمل مع فريق متعدد التخصصات</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-graduation-cap"></i>
+                        التعليم
+                    </h2>
+                    <p class="section-subtitle">المسار التعليمي والخلفية الأكاديمية</p>
+                </div>
+                
+                <div class="education-grid" id="education-grid">
+                    <div class="education-card">
+                        <div class="education-content">
+                            <div class="education-degree">بكالوريوس علوم الحاسوب</div>
+                            <div class="education-institution">جامعة تل أبيب</div>
+                            <div class="education-period">2018 - 2022</div>
+                            <div class="education-gpa">GPA: 3.8/4.0</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-rocket"></i>
+                        المشاريع
+                    </h2>
+                    <p class="section-subtitle">أبرز المشاريع التي عملت عليها</p>
+                </div>
+                
+                <div class="projects-grid" id="projects-grid">
+                    <div class="project-card">
+                        <div class="project-content">
+                            <div class="project-title">منصة التجارة الإلكترونية</div>
+                            <div class="project-description">منصة متكاملة للتجارة الإلكترونية مع نظام إدارة متقدم</div>
+                            <div class="project-technologies">
+                                <span class="technology-tag">React</span>
+                                <span class="technology-tag">Node.js</span>
+                                <span class="technology-tag">MongoDB</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" target="_blank" class="project-link github">GitHub</a>
+                                <a href="#" target="_blank" class="project-link live">عرض مباشر</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-content">
+                            <div class="project-title">تطبيق إدارة المهام</div>
+                            <div class="project-description">تطبيق لإدارة المهام والمشاريع مع واجهة مستخدم حديثة</div>
+                            <div class="project-technologies">
+                                <span class="technology-tag">Vue.js</span>
+                                <span class="technology-tag">Firebase</span>
+                                <span class="technology-tag">CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" target="_blank" class="project-link github">GitHub</a>
+                                <a href="#" target="_blank" class="project-link live">عرض مباشر</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-certificate"></i>
+                        الشهادات
+                    </h2>
+                    <p class="section-subtitle">الشهادات والدورات التدريبية التي حصلت عليها</p>
+                </div>
+                
+                <div class="certificates-grid" id="certificates-grid">
+                    <div class="certificate-card">
+                        <div class="certificate-content">
+                            <div class="certificate-name">React Developer Certificate</div>
+                            <div class="certificate-issuer">Meta</div>
+                            <div class="certificate-year">2023</div>
+                            <a href="#" target="_blank" class="certificate-link">عرض الشهادة</a>
+                        </div>
+                    </div>
+                    
+                    <div class="certificate-card">
+                        <div class="certificate-content">
+                            <div class="certificate-name">Node.js Backend Development</div>
+                            <div class="certificate-issuer">Udemy</div>
+                            <div class="certificate-year">2022</div>
+                            <a href="#" target="_blank" class="certificate-link">عرض الشهادة</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-trophy"></i>
+                        الإنجازات
+                    </h2>
+                    <p class="section-subtitle">أبرز الإنجازات والجوائز التي حصلت عليها</p>
+                </div>
+                
+                <div class="achievements-grid" id="achievements-grid">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">🏆</div>
+                        <div class="achievement-title">أفضل مشروع تقني</div>
+                        <div class="achievement-description">حصلت على جائزة أفضل مشروع تقني في مسابقة الجامعة</div>
+                        <div class="achievement-year">2022</div>
+                    </div>
+                    
+                    <div class="achievement-card">
+                        <div class="achievement-icon">⭐</div>
+                        <div class="achievement-title">مطور الشهر</div>
+                        <div class="achievement-description">تم اختياري كمطور الشهر في الشركة لمدة 3 أشهر متتالية</div>
+                        <div class="achievement-year">2023</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-envelope"></i>
+                        التواصل
+                    </h2>
+                    <p class="section-subtitle">تواصل معي لأي استفسار أو مشروع</p>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-info" id="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:majd@example.com">majd@example.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+972-5X-XXX-XXXX">+972-5X-XXX-XXXX</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>لا يوجد مكان معين</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <a href="https://github.com/majd-egbarieh" target="_blank">GitHub</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <a href="https://linkedin.com/in/majd-egbarieh" target="_blank">LinkedIn</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <a href="https://majd-dev.me" target="_blank">الموقع الشخصي</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name">الاسم</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">الموضوع</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">الرسالة</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">
+                                <span class="btn-icon">📤</span>
+                                <span class="btn-text">إرسال الرسالة</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-text">
+                            <span class="logo-char">م</span>
+                            <span class="logo-char">ج</span>
+                            <span class="logo-char">د</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        مطور ويب متكامل متخصص في تطوير حلول رقمية مبتكرة ومتطورة
+                    </p>
+                    <div class="social-links" id="social-links">
+                        <a href="https://github.com/majd-egbarieh" target="_blank" class="social-link" style="background: #333">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/majd-egbarieh" target="_blank" class="social-link" style="background: #0077b5">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://twitter.com/majd_egbarieh" target="_blank" class="social-link" style="background: #1da1f2">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#about">عني</a></li>
+                        <li><a href="#skills">المهارات</a></li>
+                        <li><a href="#projects">المشاريع</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>التواصل</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-envelope"></i> majd@example.com</p>
+                        <p><i class="fas fa-phone"></i> +972-5X-XXX-XXXX</p>
+                        <p><i class="fas fa-map-marker-alt"></i> لا يوجد مكان معين</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 مجد اغباريه. جميع الحقوق محفوظة.</p>
+                <div class="footer-actions">
+                    <button id="print-btn" class="btn btn-secondary">
+                        <i class="fas fa-print"></i>
+                        طباعة
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html> 

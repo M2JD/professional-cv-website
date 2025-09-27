@@ -1,0 +1,206 @@
+{
+  "name": "Majd Egbarieh",
+  "arabic_name": "مجد اغباريه",
+  "job_title": "Full Stack Developer",
+  "experience_years": 3,
+  "summary": "مبرمج ومطور مواقع وتطبيقات بخبرة 3 سنوات. أُتقن تصميم وتطوير أنظمة ومواقع عصرية باستخدام أحدث التقنيات، وأسعى دائمًا لتقديم حلول رقمية متميزة.",
+  "profile_image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+  "cover_image": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=1200&h=400&fit=crop",
+  "skills": [
+    { "name": "HTML", "level": 90, "icon": "fab fa-html5", "color": "#e34f26" },
+    { "name": "CSS", "level": 85, "icon": "fab fa-css3-alt", "color": "#1572b6" },
+    { "name": "JavaScript", "level": 80, "icon": "fab fa-js-square", "color": "#f7df1e" },
+    { "name": "React", "level": 75, "icon": "fab fa-react", "color": "#61dafb" },
+    { "name": "Next.js", "level": 70, "icon": "fas fa-server", "color": "#000000" },
+    { "name": "Node.js", "level": 65, "icon": "fab fa-node-js", "color": "#339933" },
+    { "name": "PHP", "level": 60, "icon": "fab fa-php", "color": "#777bb4" },
+    { "name": "Laravel", "level": 55, "icon": "fas fa-fire", "color": "#ff2d20" },
+    { "name": "MySQL", "level": 70, "icon": "fas fa-database", "color": "#4479a1" },
+    { "name": "MongoDB", "level": 60, "icon": "fas fa-leaf", "color": "#47a248" },
+    { "name": "Git", "level": 75, "icon": "fab fa-git-alt", "color": "#f05032" },
+    { "name": "Docker", "level": 50, "icon": "fab fa-docker", "color": "#2496ed" }
+  ],
+  "languages": [
+    { "name": "العربية", "level": "لغة أم", "flag": "🇮🇱" },
+    { "name": "الإنجليزية", "level": "جيد جدًا", "flag": "🇺🇸" },
+    { "name": "العبرية", "level": "متوسط", "flag": "🇮🇱" }
+  ],
+  "projects": [
+    {
+      "name": "منصة إدارة المحتوى",
+      "description": "تطوير منصة متكاملة لإدارة المحتوى باستخدام React و Node.js مع واجهة مستخدم حديثة ونظام إدارة محتوى متقدم",
+      "technologies": ["React", "Node.js", "MongoDB", "Express"],
+      "link": "https://github.com/majd-egbarieh/cms-platform",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop",
+      "github": "https://github.com/majd-egbarieh/cms-platform",
+      "live": "https://cms-platform.demo.com"
+    },
+    {
+      "name": "تطبيق التجارة الإلكترونية",
+      "description": "تطبيق متكامل للتجارة الإلكترونية مع نظام دفع آمن وإدارة مخزون متقدمة وواجهة مستخدم سلسة",
+      "technologies": ["Next.js", "Stripe", "PostgreSQL", "Tailwind CSS"],
+      "link": "https://github.com/majd-egbarieh/ecommerce-app",
+      "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&h=250&fit=crop",
+      "github": "https://github.com/majd-egbarieh/ecommerce-app",
+      "live": "https://ecommerce-app.demo.com"
+    },
+    {
+      "name": "موقع شخصي تفاعلي",
+      "description": "موقع شخصي حديث مع تصميم متجاوب وتفاعلات متقدمة ورسوم متحركة سلسة",
+      "technologies": ["HTML", "CSS", "JavaScript", "GSAP"],
+      "link": "https://majd-dev.me",
+      "image": "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=400&h=250&fit=crop",
+      "github": "https://github.com/majd-egbarieh/portfolio",
+      "live": "https://majd-dev.me"
+    },
+    {
+      "name": "تطبيق إدارة المهام",
+      "description": "تطبيق لإدارة المهام والمشاريع مع ميزات التعاون في الوقت الفعلي وتتبع التقدم",
+      "technologies": ["Vue.js", "Firebase", "Vuetify", "PWA"],
+      "link": "https://github.com/majd-egbarieh/task-manager",
+      "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=400&h=250&fit=crop",
+      "github": "https://github.com/majd-egbarieh/task-manager",
+      "live": "https://task-manager.demo.com"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Senior Full Stack Developer",
+      "company": "شركة التقنية المتقدمة",
+      "period": "2022 - الحالي",
+      "description": "تطوير تطبيقات ويب متكاملة باستخدام React و Node.js، والعمل مع فريق متعدد التخصصات، وإدارة مشاريع تقنية معقدة",
+      "logo": "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=100&h=100&fit=crop",
+      "achievements": [
+        "تطوير 5 تطبيقات ويب متكاملة",
+        "تحسين أداء التطبيقات بنسبة 40%",
+        "تدريب فريق من 3 مطورين جدد"
+      ]
+    },
+    {
+      "position": "Frontend Developer",
+      "company": "استوديو التصميم الرقمي",
+      "period": "2021 - 2022",
+      "description": "تصميم وتطوير واجهات مستخدم حديثة ومتجاوبة باستخدام React و CSS المتقدم مع التركيز على تجربة المستخدم",
+      "logo": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=100&h=100&fit=crop",
+      "achievements": [
+        "تطوير 10 واجهات مستخدم",
+        "تحسين سرعة التحميل بنسبة 60%",
+        "الحصول على تقييم 4.8/5 من العملاء"
+      ]
+    },
+    {
+      "position": "Web Developer",
+      "company": "فري لانسر",
+      "period": "2020 - 2021",
+      "description": "تطوير مواقع ويب للعملاء باستخدام HTML, CSS, JavaScript و PHP مع التركيز على التصميم المتجاوب",
+      "logo": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=100&h=100&fit=crop",
+      "achievements": [
+        "إنجاز 15 مشروع ويب",
+        "العمل مع 20 عميل مختلف",
+        "تقييم 5 نجوم من جميع العملاء"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "React Developer Certification",
+      "issuer": "Meta",
+      "year": "2023",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=200&h=150&fit=crop",
+      "link": "https://certificates.meta.com/react-developer"
+    },
+    {
+      "name": "Full Stack Web Development",
+      "issuer": "Udemy",
+      "year": "2022",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=200&h=150&fit=crop",
+      "link": "https://udemy.com/certificate/fullstack-web-dev"
+    },
+    {
+      "name": "JavaScript Advanced Concepts",
+      "issuer": "Coursera",
+      "year": "2021",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=200&h=150&fit=crop",
+      "link": "https://coursera.org/verify/javascript-advanced"
+    },
+    {
+      "name": "AWS Cloud Practitioner",
+      "issuer": "Amazon Web Services",
+      "year": "2023",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=200&h=150&fit=crop",
+      "link": "https://aws.amazon.com/certification/cloud-practitioner"
+    }
+  ],
+  "education": [
+    {
+      "degree": "بكالوريوس علوم الحاسوب",
+      "institution": "جامعة تل أبيب",
+      "period": "2017 - 2021",
+      "gpa": "3.8/4.0",
+      "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9e1?w=200&h=150&fit=crop"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "أفضل مطور ويب",
+      "description": "حصلت على جائزة أفضل مطور ويب في مسابقة التطوير المحلية",
+      "year": "2023",
+      "icon": "🏆"
+    },
+    {
+      "title": "مشروع مفتوح المصدر",
+      "description": "ساهمت في تطوير مكتبة React مفتوحة المصدر مع 1000+ نجمة",
+      "year": "2022",
+      "icon": "⭐"
+    },
+    {
+      "title": "متحدث في مؤتمر",
+      "description": "قدمت محاضرة في مؤتمر React المحلي حول أفضل الممارسات",
+      "year": "2022",
+      "icon": "🎤"
+    }
+  ],
+  "contact": {
+    "email": "majd@example.com",
+    "phone": "+972-5X-XXX-XXXX",
+    "github": "https://github.com/majd-egbarieh",
+    "portfolio": "https://majd-dev.me",
+    "linkedin": "https://linkedin.com/in/majd-egbarieh",
+    "twitter": "https://twitter.com/majd_egbarieh",
+    "location": "لا يوجد مكان معين",
+    "timezone": "GMT+2"
+  },
+  "social_links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/majd-egbarieh",
+      "icon": "fab fa-github",
+      "color": "#333"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://linkedin.com/in/majd-egbarieh",
+      "icon": "fab fa-linkedin",
+      "color": "#0077b5"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://twitter.com/majd_egbarieh",
+      "icon": "fab fa-twitter",
+      "color": "#1da1f2"
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://majd-dev.me",
+      "icon": "fas fa-globe",
+      "color": "#3498db"
+    }
+  ],
+  "interests": [
+    "تطوير الويب الحديث",
+    "تعلم الذكاء الاصطناعي",
+    "التصميم التفاعلي",
+    "التكنولوجيا الناشئة",
+    "القراءة والكتابة التقنية"
+  ]
+} 

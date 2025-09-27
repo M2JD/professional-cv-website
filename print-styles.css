@@ -1,0 +1,248 @@
+/* Print Styles for CV */
+/* تحسين تجربة الطباعة للسيرة الذاتية */
+
+@media print {
+    /* إعدادات الصفحة */
+    @page {
+        margin: 1cm;
+        size: A4;
+    }
+    
+    /* إخفاء العناصر غير المرغوب فيها */
+    .header-actions,
+    .footer,
+    .btn,
+    .social-links,
+    .theme-btn {
+        display: none !important;
+    }
+    
+    /* تحسين الخلفية */
+    body {
+        background: white !important;
+        color: black !important;
+        font-size: 12pt;
+        line-height: 1.4;
+    }
+    
+    /* تحسين الحاوية */
+    .container {
+        box-shadow: none !important;
+        margin: 0 !important;
+        border-radius: 0 !important;
+        max-width: 100% !important;
+    }
+    
+    /* تحسين الهيدر */
+    .header {
+        background: #f8f9fa !important;
+        color: #2c3e50 !important;
+        padding: 20px !important;
+        border-bottom: 2px solid #3498db !important;
+    }
+    
+    .profile-text h1 {
+        color: #2c3e50 !important;
+    }
+    
+    .profile-text h2 {
+        color: #3498db !important;
+    }
+    
+    .profile-text p {
+        color: #555 !important;
+    }
+    
+    /* تحسين المحتوى الرئيسي */
+    .main-content {
+        padding: 20px !important;
+    }
+    
+    /* تحسين الأقسام */
+    .section {
+        margin-bottom: 25px !important;
+        page-break-inside: avoid;
+    }
+    
+    .section-title {
+        color: #2c3e50 !important;
+        border-bottom: 2px solid #3498db !important;
+        margin-bottom: 15px !important;
+    }
+    
+    /* تحسين معلومات التواصل */
+    .contact-item {
+        background: #f8f9fa !important;
+        border: 1px solid #e0e0e0 !important;
+        margin-bottom: 8px !important;
+    }
+    
+    .contact-item a {
+        color: #2c3e50 !important;
+        text-decoration: none !important;
+    }
+    
+    /* تحسين المهارات */
+    .skill-item {
+        background: #f8f9fa !important;
+        border: 1px solid #e0e0e0 !important;
+        margin-bottom: 10px !important;
+    }
+    
+    .skill-bar {
+        background: #e0e0e0 !important;
+        border: 1px solid #ccc !important;
+    }
+    
+    .skill-progress {
+        background: #3498db !important;
+    }
+    
+    /* تحسين اللغات */
+    .language-item {
+        background: #f8f9fa !important;
+        border: 1px solid #e0e0e0 !important;
+        margin-bottom: 8px !important;
+    }
+    
+    /* تحسين الشهادات */
+    .certificate-item {
+        background: #f8f9fa !important;
+        border: 1px solid #e0e0e0 !important;
+        margin-bottom: 10px !important;
+    }
+    
+    /* تحسين Timeline */
+    .timeline::before {
+        background: #3498db !important;
+    }
+    
+    .timeline-item {
+        background: #f8f9fa !important;
+        border: 1px solid #e0e0e0 !important;
+        margin-bottom: 15px !important;
+    }
+    
+    .timeline-item::before {
+        background: #3498db !important;
+        border: 2px solid white !important;
+    }
+    
+    /* تحسين المشاريع */
+    .project-item {
+        background: #f8f9fa !important;
+        border: 1px solid #e0e0e0 !important;
+        margin-bottom: 15px !important;
+    }
+    
+    .technology-tag {
+        background: #3498db !important;
+        color: white !important;
+        border: 1px solid #2980b9 !important;
+    }
+    
+    .project-link {
+        color: #3498db !important;
+        text-decoration: none !important;
+    }
+    
+    /* تحسين الروابط */
+    a {
+        color: #3498db !important;
+        text-decoration: none !important;
+    }
+    
+    /* منع كسر الصفحة في العناصر المهمة */
+    .profile-info,
+    .contact-section,
+    .skills-section,
+    .languages-section,
+    .certificates-section,
+    .experience-section,
+    .projects-section {
+        page-break-inside: avoid;
+    }
+    
+    /* تحسين التخطيط للطباعة */
+    .content-grid {
+        display: block !important;
+        gap: 0 !important;
+    }
+    
+    .left-column,
+    .right-column {
+        width: 100% !important;
+        margin-bottom: 20px !important;
+    }
+    
+    /* تحسين الخطوط للطباعة */
+    * {
+        font-family: 'Cairo', Arial, sans-serif !important;
+    }
+    
+    /* تحسين الأيقونات */
+    .fas,
+    .fab {
+        color: #3498db !important;
+    }
+    
+    /* إضافة معلومات الصفحة */
+    .container::after {
+        content: "تم إنشاء هذه السيرة الذاتية بواسطة مجد اغباريه - " attr(data-date);
+        display: block;
+        text-align: center;
+        font-size: 10pt;
+        color: #7f8c8d;
+        margin-top: 20px;
+        border-top: 1px solid #e0e0e0;
+        padding-top: 10px;
+    }
+}
+
+/* تحسين الطباعة للشاشات الصغيرة */
+@media print and (max-width: 768px) {
+    .header-content {
+        flex-direction: column !important;
+        text-align: center !important;
+    }
+    
+    .profile-info {
+        flex-direction: column !important;
+        text-align: center !important;
+    }
+    
+    .main-content {
+        padding: 15px !important;
+    }
+    
+    .section-title {
+        font-size: 14pt !important;
+    }
+    
+    .profile-text h1 {
+        font-size: 18pt !important;
+    }
+    
+    .profile-text h2 {
+        font-size: 14pt !important;
+    }
+}
+
+/* تحسين الطباعة للشاشات الكبيرة */
+@media print and (min-width: 1200px) {
+    .container {
+        max-width: 21cm !important;
+        margin: 0 auto !important;
+    }
+    
+    .content-grid {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 30px !important;
+    }
+    
+    .left-column,
+    .right-column {
+        width: auto !important;
+    }
+} 
